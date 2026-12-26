@@ -1,0 +1,208 @@
+{
+  "name": "Catppuccin Latte + Mocha (Yellow)",
+  "description": "Catppuccin Latte for Light mode and Mocha for Dark mode, with Yellow accent.",
+  "authors": [
+    {
+      "name": "ChatGPT"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "HEADER_PRIMARY": [
+      "#cdd6f4",
+      "#4c4f69",
+      "#cdd6f4"
+    ],
+    "HEADER_SECONDARY": [
+      "#bac2de",
+      "#5c5f77",
+      "#bac2de"
+    ],
+    "TEXT_NORMAL": [
+      "#cdd6f4",
+      "#4c4f69",
+      "#cdd6f4"
+    ],
+    "TEXT_MUTED": [
+      "#a6adc8",
+      "#6c6f85",
+      "#a6adc8"
+    ],
+    "TEXT_LINK": [
+      "#89b4fa",
+      "#1e66f5",
+      "#89b4fa"
+    ],
+    "INTERACTIVE_NORMAL": [
+      "#bac2de",
+      "#5c5f77",
+      "#bac2de"
+    ],
+    "INTERACTIVE_HOVER": [
+      "#f5e0dc",
+      "#dc8a78",
+      "#f5e0dc"
+    ],
+    "INTERACTIVE_ACTIVE": [
+      "#f9e2af",
+      "#df8e1d",
+      "#f9e2af"
+    ],
+    "INTERACTIVE_MUTED": [
+      "#6c7086",
+      "#9ca0b0",
+      "#6c7086"
+    ],
+    "BACKGROUND_PRIMARY": [
+      "#1e1e2e",
+      "#eff1f5",
+      "#1e1e2e"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#181825",
+      "#e6e9ef",
+      "#181825"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#181825",
+      "#e6e9ef",
+      "#181825"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#11111b",
+      "#dce0e8",
+      "#11111b"
+    ],
+    "BACKGROUND_ACCENT": [
+      "#45475a",
+      "#ccd0da",
+      "#45475a"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#181825",
+      "#e6e9ef",
+      "#181825"
+    ],
+    "BACKGROUND_MOBILE_PRIMARY": [
+      "#1e1e2e",
+      "#eff1f5",
+      "#1e1e2e"
+    ],
+    "BACKGROUND_MOBILE_SECONDARY": [
+      "#181825",
+      "#e6e9ef",
+      "#181825"
+    ],
+    "BACKGROUND_NESTED_FLOATING": [
+      "#11111b",
+      "#dce0e8",
+      "#11111b"
+    ],
+    "BACKGROUND_MESSAGE_HOVER": [
+      "#313244",
+      "#e6e9ef",
+      "#313244"
+    ],
+    "BACKGROUND_MODIFIER_HOVER": [
+      "#313244",
+      "#e6e9ef",
+      "#313244"
+    ],
+    "BACKGROUND_MODIFIER_ACTIVE": [
+      "#45475a",
+      "#ccd0da",
+      "#45475a"
+    ],
+    "BACKGROUND_MODIFIER_SELECTED": [
+      "#45475a",
+      "#ccd0da",
+      "#45475a"
+    ],
+    "BACKGROUND_MODIFIER_ACCENT": [
+      "#585b70",
+      "#bcc0cc",
+      "#585b70"
+    ],
+    "SCROLLBAR_THIN_THUMB": [
+      "#585b70",
+      "#bcc0cc",
+      "#585b70"
+    ],
+    "SCROLLBAR_THIN_TRACK": [
+      "#181825",
+      "#e6e9ef",
+      "#181825"
+    ],
+    "SCROLLBAR_AUTO_THUMB": [
+      "#6c7086",
+      "#9ca0b0",
+      "#6c7086"
+    ],
+    "SCROLLBAR_AUTO_TRACK": [
+      "#181825",
+      "#e6e9ef",
+      "#181825"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#181825",
+      "#e6e9ef",
+      "#181825"
+    ],
+    "CHANNELS_DEFAULT": [
+      "#a6adc8",
+      "#6c6f85",
+      "#a6adc8"
+    ],
+    "TEXT_DANGER": [
+      "#f38ba8",
+      "#d20f39",
+      "#f38ba8"
+    ],
+    "KEYBOARD": [
+      "#181825",
+      "#e6e9ef",
+      "#181825"
+    ],
+    "CHANNEL_ICON": [
+      "#a6adc8",
+      "#6c6f85",
+      "#a6adc8"
+    ],
+    "CHAT_BACKGROUND": [
+      "#1e1e2e",
+      "#eff1f5",
+      "#1e1e2e"
+    ],
+    "SPOILER_HIDDEN_BACKGROUND": [
+      "#45475a",
+      "#ccd0da",
+      "#45475a"
+    ],
+    "SPOILER_REVEALED_BACKGROUND": [
+      "#585b70",
+      "#bcc0cc",
+      "#585b70"
+    ]
+  },
+  "rawColors": {
+    "PRIMARY_100": "#fff1c1",
+    "PRIMARY_200": "#f9e2af",
+    "PRIMARY_300": "#f5c875",
+    "PRIMARY_360": "#eeb94f",
+    "PRIMARY_400": "#e5b45c",
+    "PRIMARY_500": "#c99a45",
+    "PRIMARY_600": "#8c6b31",
+    "PRIMARY_630": "#45475a",
+    "PRIMARY_660": "#313244",
+    "PRIMARY_700": "#1e1e2e",
+    "PRIMARY_800": "#11111b",
+    "BRAND_260": "#f9e2af",
+    "BRAND_360": "#f5c875",
+    "BRAND_500": "#e5b45c",
+    "BRAND_560": "#c99a45",
+    "WHITE_500": "#ffffff",
+    "YELLOW_300": "#f9e2af",
+    "GREEN_360": "#a6e3a1",
+    "RED_400": "#f38ba8"
+  }
+}
